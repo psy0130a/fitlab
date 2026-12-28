@@ -1,0 +1,24 @@
+{
+  "name": "FitLab 训练档案",
+  "id": "./",
+  "scope": "./",
+  "short_name": "训练档案",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "background_color": "#f4f4ee",
+  "theme_color": "#16473b",
+  "icons": [
+    {
+      "src": "./app-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./app-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
